@@ -1,0 +1,13 @@
+{
+  "name": "hairvista-ai",
+  "version": "1.0.0",
+  "description": "HairVista AI — run both frontend and backend together",
+  "scripts": {
+    "dev": "concurrently --names \"backend,frontend\" --prefix-colors \"blue,green\" \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "frontend": "npm run dev --prefix frontend",
+    "backend": "npm run dev --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
