@@ -1,0 +1,9 @@
+{
+  "name": "hairvista-backend",
+  "version": "1.0.0",
+  "description": "HairVista AI Flask backend",
+  "scripts": {
+    "dev": ".venv/bin/python app.py",
+    "start": ".venv/bin/python app.py"
+  }
+}
